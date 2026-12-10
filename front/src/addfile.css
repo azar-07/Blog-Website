@@ -1,0 +1,92 @@
+.blog-form-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 32px 16px;
+    background: #f4f7fb;
+    color: #1f2937;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.blog-form {
+    width: min(100%, 640px);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.blog-form h1 {
+    margin-bottom: 8px;
+    color: #172033;
+}
+
+.blog-form label {
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.blog-form input,
+.blog-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font: inherit;
+}
+
+.blog-form input:focus,
+.blog-form textarea:focus {
+    border-color: #3b82f6;
+    outline: 3px solid rgba(59, 130, 246, 0.15);
+}
+
+.blog-form textarea {
+    resize: vertical;
+}
+
+.blog-form-back {
+    align-self: flex-start;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #2563eb;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.blog-form-preview {
+    width: min(100%, 320px);
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.blog-form-submit,
+.blog-form-page > button {
+    margin-top: 12px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.blog-form-submit:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+@media (max-width: 500px) {
+    .blog-form {
+        padding: 22px;
+    }
+}

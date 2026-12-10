@@ -1,0 +1,333 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.blog-card-actions {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    right: 18px;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.deletebutton,
+.editbutton {
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+}
+
+.deletebutton {
+    color: #b91c1c;
+    background: #fff;
+}
+
+.editbutton {
+    color: #1d4ed8;
+    background: #fff;
+}
+
+.home-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top right, rgba(78, 123, 255, 0.12), transparent 28rem),
+        #f4f7fb;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1f2937;
+}
+
+/* Navbar */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 72px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(30, 64, 175, 0.08);
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.navbar h2 {
+    color: #2563eb;
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+.navbar button {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.navbar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 11px 22px rgba(37, 99, 235, 0.28);
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    position: relative;
+    max-width: 1200px;
+    min-height: 280px;
+    margin: 32px auto;
+    padding: 58px 64px;
+    border-radius: 22px;
+    overflow: hidden;
+    background:
+        linear-gradient(120deg, rgba(37, 99, 235, 0.96), rgba(14, 165, 233, 0.82)),
+        #2563eb;
+    box-shadow: 0 18px 40px rgba(37, 99, 235, 0.18);
+}
+
+.welcome-section::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    right: -90px;
+    bottom: -170px;
+    border: 55px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.welcome-section h1 {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    color: white;
+    font-size: clamp(32px, 5vw, 50px);
+    line-height: 1.08;
+    margin-bottom: 16px;
+    letter-spacing: -1.5px;
+}
+
+.welcome-section p {
+    position: relative;
+    z-index: 1;
+    max-width: 580px;
+    color: rgba(255, 255, 255, 0.88);
+    margin-bottom: 24px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.welcome-section button {
+    position: relative;
+    z-index: 1;
+    background: white;
+    color: #2563eb;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+    transition: transform 0.2s ease;
+}
+
+.welcome-section button:hover {
+    transform: translateY(-2px);
+}
+
+/* Blog Section */
+
+.blogs-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 22px 0 60px;
+}
+
+.blogs-section h2 {
+    color: #172033;
+    font-size: 28px;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.blog-subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Blog Grid */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual Blog Card */
+
+.blog-card {
+    position: relative;
+    background-color: white;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 16px;
+    padding: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 38px rgba(15, 23, 42, 0.12);
+}
+
+/* Blog Image */
+
+.blog-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 11px;
+    display: block;
+    background: #e8eef7;
+}
+
+.blog-image-link {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 11px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.blog-image-link:focus-visible,
+.deletebutton:focus-visible,
+.editbutton:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Three Dot Menu */
+
+.card-menu {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 2;
+}
+
+.card-menu button {
+    background: rgba(255, 255, 255, 0.94);
+    border: none;
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+/* Blog Details */
+
+.blog-info {
+    padding: 16px 8px 12px;
+}
+
+.blog-info h3 {
+    color: #1e293b;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.blog-info p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Empty Message */
+
+.empty-message {
+    grid-column: 1 / -1;
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    background: white;
+    border: 1px dashed #cbd5e1;
+    border-radius: 16px;
+    text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .blog-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .welcome-section,
+    .blogs-section {
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+}
+
+@media (max-width: 750px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-section {
+        margin: 20px;
+        padding: 38px 28px;
+        min-height: 260px;
+    }
+
+    .blogs-section {
+        margin: 0;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+}

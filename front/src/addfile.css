@@ -38,7 +38,6 @@
     border-radius: 9px;
     font: inherit;
 }
-
 .blog-form input:focus,
 .blog-form textarea:focus {
     border-color: #3b82f6;
@@ -48,7 +47,6 @@
 .blog-form textarea {
     resize: vertical;
 }
-
 .blog-form-back {
     align-self: flex-start;
     padding: 0;

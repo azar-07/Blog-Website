@@ -1,4 +1,3 @@
-
 import { useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
@@ -49,7 +48,7 @@ function Home() {
     return (
         <div className="home-page">
             <nav className="navbar">
-                <h2>My Blog</h2>
+                <h2>📱 My Blog</h2>
                 <button onClick={() => navigate("/blogs")}>
                     + Add Blog
                 </button>
